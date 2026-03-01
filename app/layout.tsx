@@ -7,9 +7,12 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  title: {
+    default: 'TeleRank - Telegram Channel Analytics & Rankings',
+    template: '%s | TeleRank',
+  },
+  description: 'Track, analyze, and rank Telegram channels. Get insights on growth, engagement, and content performance.',
+  keywords: ['telegram', 'analytics', 'channel ranking', 'telegram stats', 'channel growth'],
   icons: {
     icon: [
       {
@@ -27,6 +30,10 @@ export const metadata: Metadata = {
     ],
     apple: '/apple-icon.png',
   },
+}
+
+export const viewport = {
+  themeColor: '#0d1117',
 }
 
 export default function RootLayout({
